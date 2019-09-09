@@ -22,4 +22,4 @@ Using the library to download OWM data is a bit simpler. For details inspect the
 
 ## Example
 
-See an example of use in [example.py](https://github.com/JozefStefanInstitute/weather-data/blob/master/example.py).
+See an example of use in [example.py](https://github.com/ew-shopp/weather-data/blob/master/example.py) and [example notebook](https://github.com/ew-shopp/weather-data/blob/master/Example.ipynb).
